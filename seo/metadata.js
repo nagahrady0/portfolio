@@ -14,7 +14,17 @@ export function getMetadata(locale) {
     metadataBase: new URL(baseUrl),
     title,
     description,
-
+  keywords: [
+    "nagah rady",
+    "نجاح راضي",
+    "Full Stack Developer",
+    "Back End Developer",
+    "Front End Developer",
+    "Web Designer",
+    "مصمم مواقع",
+    "مطور واجهات امامية",
+    "مطور واجهات خلفية"
+  ],
     alternates: {
       canonical: `${baseUrl}/${locale}`,
       languages: {

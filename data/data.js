@@ -1,5 +1,12 @@
 export const data = [
 {
+	"src":'/qclinic.png',
+	"title":'Dr. Q Clinic',
+	"type":'projects',
+	"technology":"Next.js and tailwind css",	 
+	"link":"https://q-clinic.vercel.app/"
+},
+{
 	"src":'/country.jpg',
 	"title":'REST Countries API with color ',
 	"type":'challenges',

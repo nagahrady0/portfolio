@@ -3,6 +3,7 @@ import "../globals.css";
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import { getMetadata } from '@/seo/metadata';
+import JsonLd from '@/seo/metadata';
 import { Cairo, Inter } from "next/font/google";
 
 const cairo = Cairo({
@@ -34,6 +35,7 @@ export default async function RootLayout({ children, params }) {
   return (
     <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} className="theme-dark" suppressHydrationWarning>
       <body className={`${cairo.variable} ${inter.variable}`}>
+        <JsonLd />
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>

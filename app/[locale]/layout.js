@@ -3,7 +3,7 @@ import "../globals.css";
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import { getMetadata } from '@/seo/metadata';
-import JsonLd from '@/seo/metadata';
+import JsonLd from '@/seo/JsonLd';
 import { Cairo, Inter } from "next/font/google";
 
 const cairo = Cairo({

@@ -1,17 +1,19 @@
-export default function JsonLd() {
+export default function JsonLd({ locale }) {
+  const isAr = locale === "ar";
   const siteUrl = "https://nagahrady.site";
 
   const data = {
     "@context": "https://schema.org",
     "@type": "Person",
     "@id": `${siteUrl}/#person`,
-    name: "نجاح راضي علي",
-    alternateName: ["بشمهندس نجاح راضي", "Nagah Rady"],
+    name: isAr ? "نجاح راضي علي" : "Nagah Rady",
+    alternateName: ["نجاح راضي", "Nagah Rady"],
     url: siteUrl,
     image: `${siteUrl}/logo.png`,
-    jobTitle: "Full Stack Developer (Freelancer)",
-    description:
-      "مطور ويب Full Stack، أعمل بـ Next.js و Node.js و Express و GraphQL و Sequelize، وأساعد العملاء في بناء وتحسين مواقعهم.",
+    jobTitle: "Full Stack Developer",
+    description: isAr
+      ? "مطور ويب Full Stack، أعمل بـ Next.js و Node.js و Express و GraphQL و Sequelize، وأساعد العملاء في بناء وتحسين مواقعهم."
+      : "Full Stack Developer working with Next.js, Node.js, Express, GraphQL and Sequelize, helping clients build and improve their websites.",
     knowsAbout: ["Next.js", "Node.js", "Express.js", "GraphQL", "Sequelize"],
     sameAs: [
       "https://www.facebook.com/nagah.rady.10",
@@ -20,8 +22,8 @@ export default function JsonLd() {
     ],
     address: {
       "@type": "PostalAddress",
-      addressLocality: "السنطة",
-      addressRegion: "الغربية",
+      addressLocality: isAr ? "السنطة" : "El Santa",
+      addressRegion: isAr ? "الغربية" : "Gharbia",
       addressCountry: "EG",
     },
     email: "nagahrady6@gmail.com",

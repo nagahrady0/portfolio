@@ -7,17 +7,17 @@
   "contact": "تواصل معي",
  
   "hello": "مرحبا",
-  "i'm": "انا ",
+  "i'm": "أنا",
   "Nagah Rady": "نجاح راضي",
-  "a front end developer": "مطور واجهات أمامية",
-  "web designer": "مصمم ويب",
+  "a front end developer": "Next.js و Node.js",
+  "web designer": "React و Express",
   "i am": "أنا",
-  "header paragraph": "أنا مصمم ويب ماهر وشغوف ولدي خبرة في إنشاء مواقع ويب جذابة بصريًا وسهلة الاستخدام.",
+  "header paragraph": "أنا مطور Full Stack ماهر وشغوف ولدي خبرة في إنشاء مواقع ويب جذابة بصريًا وسهلة الاستخدام.",
   "hire me": "وظفني",
 
 
     "about title": "ما أقوم به",
-  "about paragraph": "أنا مصمم ويب ماهر وشغوف ولدي خبرة في إنشاء مواقع ويب جذابة بصريًا وسهلة الاستخدام. لدي فهم قوي للتصميم وعين حادة للتفاصيل. أنا متمكن في HTML و CSS و JavaScript بالإضافة إلى برامج التصميم مثل Adobe Photoshop و Illustrator.",
+  "about paragraph": "أنا مطور Full Stack ماهر وشغوف ولدي خبرة في إنشاء مواقع ويب جذابة بصريًا وسهلة الاستخدام. لدي فهم قوي للتصميم وعين حادة للتفاصيل. أنا متمكن في HTML و CSS و JavaScript بالإضافة إلى برامج التصميم مثل Adobe Photoshop و Illustrator.",
   "ui/ux design": "تصميم واجهة  وتجربة المستخدم",
   "ui/ux design description": "أقوم بإنشاء واجهات مستخدم بديهية وجذابة تعزز تجربة المستخدم العامة.",
   "website design": "تصميم المواقع",
@@ -43,7 +43,7 @@
 "message sent successfully": "تم إرسال رسالتك بنجاح!",
 "something went wrong": "حصل خطأ، حاول تاني",
   
-    "copyright": "حقوق النشر © 2023 نجاح راضي. جميع الحقوق محفوظة." ,
+    "copyright": "حقوق النشر © 2026 نجاح راضي. جميع الحقوق محفوظة." ,
 
 
   "title": "الصفحة مش موجودة",

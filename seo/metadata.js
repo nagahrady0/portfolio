@@ -3,28 +3,17 @@ export function getMetadata(locale) {
   const baseUrl = "https://nagahrady.site";
 
   const title = isAr
-    ? "نجاح راضي | مصمم مواقع ومطور واجهات أمامية"
-    : "Nagah Rady | Web Designer & Front End Developer";
+    ? "نجاح راضي | مطور Full Stack"
+    : "Nagah Rady | Full Stack Developer";
 
   const description = isAr
-    ? "مصمم مواقع محترف وشغوف بخبرة في إنشاء مواقع جذابة وسهلة الاستخدام."
-    : "Skilled and passionate web designer with experience in creating visually appealing and user-friendly websites.";
+    ? "مطور Full Stack أبني مواقع سريعة وسهلة الاستخدام باستخدام Next.js و Node.js."
+    : "Full Stack Developer building fast, user-friendly websites with Next.js and Node.js.";
 
   return {
     metadataBase: new URL(baseUrl),
     title,
     description,
-  keywords: [
-    "nagah rady",
-    "نجاح راضي",
-    "Full Stack Developer",
-    "Back End Developer",
-    "Front End Developer",
-    "Web Designer",
-    "مصمم مواقع",
-    "مطور واجهات امامية",
-    "مطور واجهات خلفية"
-  ],
     alternates: {
       canonical: `${baseUrl}/${locale}`,
       languages: {
@@ -39,6 +28,7 @@ export function getMetadata(locale) {
       description,
       url: `${baseUrl}/${locale}`,
       siteName: "Nagah Rady Portfolio",
+      locale: isAr ? "ar_EG" : "en_US",
       images: [
         { url: "/og-image.png", width: 1200, height: 630, alt: "Nagah Rady Portfolio" },
       ],

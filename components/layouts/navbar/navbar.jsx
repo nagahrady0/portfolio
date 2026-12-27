@@ -27,9 +27,11 @@ const Navbar = (props) => {
 
           <ul className="hidden md:flex gap-4">
             {desktopLinks.map((link, index) => (
-              <NavLink key={index} to={link} desktopLink={true} className='text-[length:var(--text-nav)]'>
-                {t(link)}
-              </NavLink>
+              <li key={index}>
+                <NavLink to={link} desktopLink={true} className='text-[length:var(--text-nav)]'>
+                  {t(link)}
+                </NavLink>
+              </li>
             ))}
           </ul>
 
@@ -42,7 +44,7 @@ const Navbar = (props) => {
             spy={true}
             className="hidden md:inline text-[length:var(--text-nav)]"
           >
-            <Button>
+            <Button as="span">
               <BiComment />
               {t('contact')}
             </Button>

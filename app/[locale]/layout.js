@@ -1,7 +1,8 @@
 import "../globals.css";
 
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages } from 'next-intl/server';
+import { getMessages, setRequestLocale } from 'next-intl/server';
+import { notFound } from 'next/navigation';
 import { getMetadata } from '@/seo/metadata';
 import JsonLd from '@/seo/JsonLd';
 import { Cairo, Inter } from "next/font/google";
@@ -29,13 +30,15 @@ export default async function RootLayout({ children, params }) {
   const resolvedParams = await params;
   // إذا كانت الـ locale غير موجودة (undefined) اجعلها الافتراضية 'en' فوراً لمنع اعتراض جوجل
   const locale = resolvedParams?.locale || 'en';
+  if (!['en', 'ar'].includes(locale)) notFound();
+  setRequestLocale(locale);
   
   const messages = await getMessages();
 
   return (
     <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} className="theme-dark" suppressHydrationWarning>
       <body className={`${cairo.variable} ${inter.variable}`}>
-        <JsonLd />
+        <JsonLd locale={locale} />
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>

@@ -54,7 +54,7 @@ const Hero = () => {
     return () => observer.disconnect();
   }, []);
 
-  const roles = [t("Nagah Rady"), t("a front end developer"), t("web designer")];
+  const roles = [t("a front end developer"), t("web designer")];
 
   return (
     <div id="home" className="px-4">
@@ -64,31 +64,28 @@ const Hero = () => {
 
           <div className="text-[length:var(--text-greeting)] font-extrabold  mb-2 capitalize">{t('hello')}</div>
 
-          <h1 className="whitespace-nowrap text-[length:var(--text-display)] font-bold capitalize">
-            {t("i'm")}
-            <span className="text-[length:var(--text-display)] font-bold text-[var(--second-color)] inline-block mb-4 ml-4">
-              <TypeAnimation
-                key={locale}
-                sequence={roles.flatMap(role => [role, 2000])}
-                wrapper="span"
-                speed={50}
-                repeat={Infinity}
-              />
-            </span>
+          <h1 className="text-[length:var(--text-display)] font-bold capitalize">
+            {t("i'm")}{" "}
+            <span className="text-[var(--second-color)]">{t("Nagah Rady")}</span>
+            <span className="block text-2xl mt-4">Full Stack Developer</span>
           </h1>
+
+          <div className="text-2xl font-semibold text-[var(--second-color)] min-h-8" aria-hidden="true">
+            <TypeAnimation
+              key={locale}
+              sequence={roles.flatMap(role => [role, 2000])}
+              wrapper="span"
+              speed={50}
+              repeat={Infinity}
+            />
+          </div>
 
           <p className=" text-[length:var(--text-hero-paragraph)] max-w-xl leading-relaxed mt-4 leading-6 text-[var(--p-color)]">{t("header paragraph")}</p>
 
-          <a
-            href="/cv/Nagah_Rady_CV.pdf"
-            download="Nagah_Rady_CV.pdf"
-            
-          >
-            <Button > 
-			<IoBagSharp /> 
-			{t("hire me")} 
-	   </Button>
-          </a>
+          <Button as="a" href="/cv/Nagah_Rady_CV.pdf" download="Nagah_Rady_CV.pdf">
+            <IoBagSharp />
+            {t("hire me")}
+          </Button>
 	 
         </div>
 

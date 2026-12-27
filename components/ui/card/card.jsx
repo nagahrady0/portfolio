@@ -1,11 +1,11 @@
 import Image from "next/image";
 import './card.css';
 
-const Card = ({ link, src, title, technology }) => {
+const Card = ({ link, src, title, technology, hidden }) => {
   return (
-    <div  className="max-[767px]:w-[90%] relative overflow-hidden h-[280px]" data-aos="fade-up">
-      <a href={link} target="_blank">
-        <Image src={`/projects${src}`} alt={title} width={300} height={300} className="w-full h-full cursor-pointer"/>
+    <div className={`max-[767px]:w-[90%] relative overflow-hidden h-[280px] ${hidden ? "hidden" : ""}`}>
+      <a href={link} target="_blank" rel="noopener noreferrer">
+        <Image src={`/projects${src}`} alt={`${title} - ${technology}`} sizes="(max-width: 767px) 90vw, 400px" width={300} height={300} className="w-full h-full cursor-pointer"/>
         <span className="before:absolute 
                          before:content-[''] 
                          before:bg-[var(--second-color)] 

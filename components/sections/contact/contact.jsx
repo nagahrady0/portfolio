@@ -43,10 +43,6 @@ const Contact = () => {
     showAlert
   });
 
-  const phoneNumber = '201027149300';
-  const openWhatsAppChat = () => window.open(`https://wa.me/${phoneNumber}`, '_blank');
-  const openTelegramChat = () => window.open(`https://t.me/+${phoneNumber}`, '_blank');
-
   return (
     <>
       {toast && (
@@ -83,8 +79,12 @@ const Contact = () => {
           </form>
 
           <div className="icons flex">
-            <FaWhatsapp  className={`${iconClass} text-[#59F878]`} onClick={openWhatsAppChat} />
-            <FaTelegram  className={`${iconClass} text-[#2FADE6]`} onClick={openTelegramChat} />
+            <a href="https://wa.me/201027149300" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <FaWhatsapp className={`${iconClass} text-[#59F878]`} />
+            </a>
+            <a href="https://t.me/+201027149300" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+              <FaTelegram className={`${iconClass} text-[#2FADE6]`} />
+            </a>
             <a href="https://www.facebook.com/nagah.rady.10" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
               <FaFacebook className={`${iconClass} text-[#4867AA]`} />
             </a>

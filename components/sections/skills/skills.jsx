@@ -7,19 +7,19 @@ import { useTranslations } from 'next-intl';
 import Heading from "@/components/ui/heading/heading"
 
 const skills = [
-  { src: '/assets/skills/bootstrap.png',                    alt: 'bootstrap' },
-  { src: '/assets/skills/png-transparent-material-ui-logo.png', alt: 'mui' },
-  { src: '/assets/skills/Tailwind_CSS_Logo.svg.png',        alt: 'tailwind' },
-  { src: '/assets/skills/SASS.png',                         alt: 'sass' },
-  { src: '/assets/skills/css.png',                          alt: 'css' },
-  { src: '/assets/skills/html.png',                         alt: 'html' },
-  { src: '/assets/skills/JS.png',                           alt: 'js' },
-  { src: '/assets/skills/jquery.png',                       alt: 'jquery' },
-  { src: '/assets/skills/TS.png',                           alt: 'ts' },
-  { src: '/assets/skills/git.png',                          alt: 'git' },
-  { src: '/assets/skills/redux.svg',                        alt: 'redux' },
-  { src: '/assets/skills/react.png',                        alt: 'reactjs' },
-  { src: '/assets/skills/nextjs-black.svg',                        alt: 'nextjs' },
+  { src: '/assets/skills/bootstrap.png',                    alt: 'Bootstrap' },
+  { src: '/assets/skills/png-transparent-material-ui-logo.png', alt: 'Material UI' },
+  { src: '/assets/skills/Tailwind_CSS_Logo.svg.png',        alt: 'Tailwind CSS' },
+  { src: '/assets/skills/SASS.png',                         alt: 'Sass' },
+  { src: '/assets/skills/css.png',                          alt: 'CSS' },
+  { src: '/assets/skills/html.png',                         alt: 'HTML' },
+  { src: '/assets/skills/JS.png',                           alt: 'JavaScript' },
+  { src: '/assets/skills/jquery.png',                       alt: 'jQuery' },
+  { src: '/assets/skills/TS.png',                           alt: 'TypeScript' },
+  { src: '/assets/skills/git.png',                          alt: 'Git' },
+  { src: '/assets/skills/redux.svg',                        alt: 'Redux' },
+  { src: '/assets/skills/react.png',                        alt: 'React' },
+  { src: '/assets/skills/nextjs-black.svg',                        alt: 'Next.js' },
 ];
 
 const imgClass = 'w-[100px] h-[100px] cursor-pointer outline-none select-none border-0';

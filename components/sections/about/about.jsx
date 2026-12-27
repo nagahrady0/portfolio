@@ -33,7 +33,7 @@ const About = () => {
               <Image src={icon} alt={key} width={50} height={50} />
             </div>
             <div>
-              <h2 className="text-[length:var(--text-heading)] font-semibold mb-1">{t(key)}</h2>
+              <h3 className="text-[length:var(--text-heading)] font-semibold mb-1">{t(key)}</h3>
               <p className=" text-[length:var(--text-small)]  text-[var(--p-color)] leading-relaxed">{t(`${key} description`)}</p>
             </div>
           </div>

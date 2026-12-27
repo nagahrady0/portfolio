@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import CustomCursor from "@/components/ui/cursor/CustomCursor";
 import SiteHeader from "@/components/layouts/navbar/SiteHeader";
 import SettingsPanel from "@/components/layouts/SettingsPanel/SettingsPanel";
@@ -10,7 +11,10 @@ import Portfolio from "@/components/sections/portfolio/portfolio";
 import Contact from "@/components/sections/contact/contact";
 import Loader from "@/components/sections/loader/loader";
 
-export default function Home() {
+export default async function Home({ params }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
   return (
     <div>
       <Loader />

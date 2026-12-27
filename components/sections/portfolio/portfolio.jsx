@@ -1,8 +1,5 @@
 "use client";
-import { useState, useEffect } from 'react';
-
-import AOS from 'aos';
-import 'aos/dist/aos.css';
+import { useState } from 'react';
 
 import { useTranslations } from 'next-intl';
 import Heading from "@/components/ui/heading/heading"
@@ -17,10 +14,6 @@ const Portfolio = () => {
   const [currentPage, setCurrentPage] = useState(1);
   const [itemsPerPage] = useState(6); // Adjust as needed
 
-  useEffect(() => {
-    AOS.init();
-  }, []);
-
   const changeCategory = (cat) => {
     setCategory(cat);
     setCurrentPage(1); // Reset to first page when changing category
@@ -29,15 +22,15 @@ const Portfolio = () => {
   const indexOfLastItem = currentPage * itemsPerPage;
   const indexOfFirstItem = indexOfLastItem - itemsPerPage;
   const filteredProjects = data.filter((el) => category === "all" || el.type === category);
-  const currentProjects = filteredProjects.slice(indexOfFirstItem, indexOfLastItem);
 
   const paginate = (pageNumber) => setCurrentPage(pageNumber);
 
-  const renderProjects = currentProjects.map((el, index) => 
-
-     <Card key={index} link={el.link} src={el.src} title={el.title} technology={el.technology} />
-
-  );
+  // every project stays in the HTML; the ones outside the current page are only hidden
+  const renderProjects = data.map((el) => {
+    const position = filteredProjects.indexOf(el);
+    const visible = position >= indexOfFirstItem && position < indexOfLastItem;
+    return <Card key={el.src} hidden={!visible} link={el.link} src={el.src} title={el.title} technology={el.technology} />;
+  });
 
   const pageNumbers = [];
   for (let i = 1; i <= Math.ceil(filteredProjects.length / itemsPerPage); i++) {
@@ -56,9 +49,9 @@ const Portfolio = () => {
         <div className="bg-[var(--second-background-color)] rounded-[25px] shadow-[1px_1px_12px_rgba(0,0,0,0.9)] px-[25px] py-0">
           <ul className="max-[767px]:w-[90%] list-none flex gap-[25px]
 ">
-            <li className={`capitalize cursor-pointer p-[15px] transition-all duration-200 text-[length:var(--text-nav)] font-medium hover:text-[var(--second-color)] ${category === "all" ? "active" : ""}`} onClick={() => changeCategory("all")}>{t("all")}</li>
-            <li className={`capitalize cursor-pointer p-[15px] transition-all duration-200 text-[length:var(--text-nav)] font-medium hover:text-[var(--second-color)] ${category === "projects" ? "active" : ""}`} onClick={() => changeCategory("projects")}>{t("projects")}</li>
-            <li className={`capitalize cursor-pointer p-[15px] transition-all duration-200 text-[length:var(--text-nav)] font-medium hover:text-[var(--second-color)] ${category === "challenges" ? "active" : ""}`} onClick={() => changeCategory("challenges")}>{t("challenges")}</li>
+            <li><button type="button" className={`capitalize cursor-pointer p-[15px] transition-all duration-200 text-[length:var(--text-nav)] font-medium hover:text-[var(--second-color)] ${category === "all" ? "active" : ""}`} onClick={() => changeCategory("all")}>{t("all")}</button></li>
+            <li><button type="button" className={`capitalize cursor-pointer p-[15px] transition-all duration-200 text-[length:var(--text-nav)] font-medium hover:text-[var(--second-color)] ${category === "projects" ? "active" : ""}`} onClick={() => changeCategory("projects")}>{t("projects")}</button></li>
+            <li><button type="button" className={`capitalize cursor-pointer p-[15px] transition-all duration-200 text-[length:var(--text-nav)] font-medium hover:text-[var(--second-color)] ${category === "challenges" ? "active" : ""}`} onClick={() => changeCategory("challenges")}>{t("challenges")}</button></li>
           </ul>
         </div>
         <div className='max-[767px]:flex max-[767px]:flex-col max-[767px]:items-center max-[767px]:justify-center max-[767px]:gap-5 grid grid-cols-3 gap-5'>
@@ -67,8 +60,9 @@ const Portfolio = () => {
         <div className="pagination">
           <ul className="list-none flex gap-[10px]">
               {pageNumbers.map(number => (
-                <li 
-                  key={number} 
+                <li key={number}>
+                <button
+                  type="button"
                   className={`cursor-pointer text-[var(--button-color)] border-2 border-[var(--btn-border-color)] p-[10px] transition-all duration-500 
                   ${currentPage === number 
                     ? "active" 
@@ -77,6 +71,7 @@ const Portfolio = () => {
                   onClick={() => paginate(number)}
                 >
                   {number}
+                </button>
                 </li>
               ))}
           </ul>

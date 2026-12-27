@@ -8,42 +8,42 @@ export const data = [
 },
 {
 	"src":'/country.jpg',
-	"title":'REST Countries API with color ',
+	"title":'REST Countries Explorer',
 	"type":'challenges',
 	"technology":"React and Redux",
 	'link':'https://nagahrady0.github.io/countries/',
 },
 {
 	"src":'/intro-component.jpg',
-	"title":'intro component',
+	"title":'Intro Component',
 	"type":'challenges',
 	"technology":"html , css and js",
 	'link':'https://nagahrady0.github.io/intro-component/',
 },
 {
 	"src":'/blog-card.jpg',
-	"title":'blog card',
+	"title":'Blog Preview Card',
 	"type":'challenges',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/blog-preview-card/',
 },
 {
 	"src":'/age-calculator.jpg',
-	"title":'age calculator',
+	"title":'Age Calculator',
 	"type":'challenges',
 	"technology":"html , css and js",
 	'link':'https://nagahrady0.github.io/age-calculator/',
 },
 {
 	"src":'/news-home-page.jpg',
-	"title":'news home page',
+	"title":'News Homepage',
 	"type":'challenges',
 	"technology":"html , css and js",
 	'link':'https://nagahrady0.github.io/news-homepage/',
 },
 {
 	"src":'/faq-accordion.jpg',
-	"title":'FAQ accordion',
+	"title":'FAQ Accordion',
 	"type":'challenges',
 	"technology":"html , css and js",
 	'link':'https://nagahrady0.github.io/faq-accordion/',
@@ -51,7 +51,7 @@ export const data = [
 
 {
 	"src":'/social-links-profile-main.jpg',
-	"title":'social-links-profile',
+	"title":'Social Links Profile',
 	"type":'challenges',
 	"technology":"html , css",
 	'link':'https://nagahrady0.github.io/social-links-profile/',
@@ -59,28 +59,28 @@ export const data = [
 
 {
 	"src":'/advice.jpg',
-	"title":'advice app',
+	"title":'Advice Generator App',
 	"type":'challenges',
 	"technology":"html , css , js and api ",
 	'link':'https://nagahrady0.github.io/advice/',
 },
 {
 	"src":'/recip-page.jpg',
-	"title":'recip-page',
+	"title":'Recipe Page',
 	"type":'challenges',
 	"technology":"html , css",
 	'link':'https://nagahrady0.github.io/recipe-page/',
 },
 {
 	"src":'/xo.png',
-	"title":'xo game',
+	"title":'XO Game',
 	"type":'projects',
 	"technology":"html , css and js ",
 	'link':'https://nagahrady0.github.io/xo/',
 },
 {
 	"src":'/todo.png',
-	"title":'todo list',
+	"title":'Todo List',
 	"type":'projects',
 	"technology":"react and react-redux",
 	'link':'https://nagahrady0.github.io/todo/',
@@ -88,7 +88,7 @@ export const data = [
 
 {
 	"src":'/3column.jpg',
-	"title":'column app',
+	"title":'3-Column Preview Cards',
 	"type":'challenges',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/3-column-card-component/',
@@ -96,7 +96,7 @@ export const data = [
 
 {
 	"src":'/four-card-feature-section.jpg',
-	"title":'four-card-feature-section-master',
+	"title":'Four Card Feature Section',
 	"type":'challenges',
 	"technology":"html and css and js ",
 	'link':'https://nagahrady0.github.io/four-card-feature/',
@@ -104,7 +104,7 @@ export const data = [
 
 {
 	"src":'/nft-preview-card-component-main.jpg',
-	"title":'nft-preview-card-component-main',
+	"title":'NFT Preview Card',
 	"type":'challenges',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/nft-preview-card/',
@@ -112,7 +112,7 @@ export const data = [
 
 {
 	"src":'/huddle-landing-page-with-single-introductory-section-master.jpg',
-	"title":'huddle-landing-page',
+	"title":'Huddle Landing Page',
 	"type":'challenges',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/huddle-landing/',
@@ -120,7 +120,7 @@ export const data = [
 
 {
 	"src":'/product-preview-card-component-main.jpg',
-	"title":'product-preview-card',
+	"title":'Product Preview Card',
 	"type":'challenges',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/product-preview/',
@@ -128,7 +128,7 @@ export const data = [
 
 {
 	"src":'/qr-code-component-main.jpg',
-	"title":'qr-code-component',
+	"title":'QR Code Card',
 	"type":'challenges',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/qr-code-card/',
@@ -136,7 +136,7 @@ export const data = [
 
 {
 	"src":'/results-summary-component-main.jpg',
-	"title":'results-summary-component',
+	"title":'Results Summary Card',
 	"type":'challenges',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/results-summary/',
@@ -144,7 +144,7 @@ export const data = [
 
 {
 	"src":'/single-price-grid-component-master.jpg',
-	"title":'single-price-grid-component',
+	"title":'Single Price Grid',
 	"type":'challenges',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/single-price/',
@@ -153,7 +153,7 @@ export const data = [
 
 {
 	"src":'/social-proof-section-master.jpg',
-	"title":'social-proof-section',
+	"title":'Social Proof Section',
 	"type":'challenges',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/social-proof-section/',
@@ -161,7 +161,7 @@ export const data = [
 
 {
 	"src":'/stats-preview-card-component-main.jpg',
-	"title":'stats-preview-card-component',
+	"title":'Stats Preview Card',
 	"type":'projects',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/stats-preview-card/',
@@ -170,7 +170,7 @@ export const data = [
 
 {
 	"src":'/clipboard-landing-page-master.jpg',
-	"title":'clipboard-landing-page',
+	"title":'Clipboard Landing Page',
 	"type":'projects',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/clipboard/',
@@ -178,7 +178,7 @@ export const data = [
 
 {
 	"src":'/fylo-data-storage-component-master.jpg',
-	"title":'fylo-data-storage-component',
+	"title":'Fylo Data Storage',
 	"type":'projects',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/fylo-data-storage/',
@@ -186,7 +186,7 @@ export const data = [
 
 {
 	"src":'/fylo-landing-page-with-two-column-layout-master.jpg',
-	"title":'fylo-landing-page-with-two-column-layout',
+	"title":'Fylo Two-Column Landing Page',
 	"type":'projects',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/fylo/',
@@ -194,7 +194,7 @@ export const data = [
 
 {
 	"src":'/huddle-landing-page-with-alternating-feature-blocks-master.jpg',
-	"title":'huddle-landing-page-with-alternating-feature-blocks',
+	"title":'Huddle Feature Blocks Page',
 	"type":'projects',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/huddle/',
@@ -202,7 +202,7 @@ export const data = [
 
 {
 	"src":'/testimonials-grid-section-main.jpg',
-	"title":'testimonials-grid-section',
+	"title":'Testimonials Grid',
 	"type":'projects',
 	"technology":"html and css",
 	'link':'https://nagahrady0.github.io/testimonials/',

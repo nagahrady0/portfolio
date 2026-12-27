@@ -5,7 +5,7 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 import './contact.css';
 import { useTranslations } from 'next-intl';
-import { FaWhatsapp, FaTelegram, FaFacebook, FaInstagram, FaTwitter, FaYoutube } from 'react-icons/fa';
+import { FaWhatsapp, FaTelegram, FaFacebook } from 'react-icons/fa';
 import Toast from '@/components/ui/toast/Toast';
 import Heading from "@/components/ui/heading/heading"
 import Button from "@/components/ui/button/button";
@@ -43,9 +43,9 @@ const Contact = () => {
     showAlert
   });
 
-  const phoneNumber = '01027149300';
+  const phoneNumber = '201027149300';
   const openWhatsAppChat = () => window.open(`https://wa.me/${phoneNumber}`, '_blank');
-  const openTelegramChat = () => window.open(`https://t.me/add?phone=${encodeURIComponent(phoneNumber)}`, '_blank');
+  const openTelegramChat = () => window.open(`https://t.me/+${phoneNumber}`, '_blank');
 
   return (
     <>
@@ -85,17 +85,8 @@ const Contact = () => {
           <div className="icons flex">
             <FaWhatsapp  className={`${iconClass} text-[#59F878]`} onClick={openWhatsAppChat} />
             <FaTelegram  className={`${iconClass} text-[#2FADE6]`} onClick={openTelegramChat} />
-            <a href="https://www.facebook.com/nagah.rady.10" target="_blank">
+            <a href="https://www.facebook.com/nagah.rady.10" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
               <FaFacebook className={`${iconClass} text-[#4867AA]`} />
-            </a>
-            <a href="" target="_blank">
-              <FaTwitter  className={`${iconClass} text-[#1EA1F3]`} />
-            </a>
-            <a href="" target="_blank">
-              <FaInstagram className={`${iconClass} text-[#F501C0]`} />
-            </a>
-            <a href="" target="_blank">
-              <FaYoutube  className={`${iconClass} text-[#FF0808]`} />
             </a>
           </div>
 

@@ -130,3 +130,12 @@
   50% { background: var(--second-color); }
   100% { background: var(--second-background-color); }
 }
+
+/* fades out by itself after 1.5s, no JavaScript needed */
+.loader-overlay {
+  animation: loader-out 0.4s ease 1.5s forwards;
+}
+
+@keyframes loader-out {
+  to { opacity: 0; visibility: hidden; }
+}

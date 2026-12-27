@@ -2,7 +2,7 @@ import './loader.css';
 
 const Loader = () => {
   return (
-    <div style={{
+    <div className="loader-overlay" aria-hidden="true" style={{
       position: 'fixed',
       inset: 0,
       display: 'flex',

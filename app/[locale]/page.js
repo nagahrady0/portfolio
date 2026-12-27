@@ -8,10 +8,12 @@ import About from "@/components/sections/about/about";
 import Skills from "@/components/sections/skills/skills";
 import Portfolio from "@/components/sections/portfolio/portfolio";
 import Contact from "@/components/sections/contact/contact";
+import Loader from "@/components/sections/loader/loader";
 
 export default function Home() {
   return (
     <div>
+      <Loader />
       <CustomCursor />
       <SiteHeader />
       <main>
